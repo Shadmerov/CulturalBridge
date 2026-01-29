@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Welcome Coffee Meetup",
+    "date": "Monday, December 22, 2025",
+    "time": "3:00 PM - 5:00 PM",
+    "location": "Café Mulassano, Piazza Castello",
+    "attendees": 8,
+    "maxAttendees": 15,
+    "category": "Language",
+    "description": "A casual meetup for new and existing students to connect over coffee. Perfect for making your first connections in Turin.",
+    "organizer": "POLITO Student Association",
+    "whatToKnow": [
+      "No registration required",
+      "All students welcome",
+      "Free coffee for first 10 attendees",
+      "Great for networking"
+    ],
+    "whatToBring": "Just yourself and a smile!"
+  },
+  {
+    "id": 2,
+    "name": "Language Exchange at Polito",
+    "date": "Friday, December 27, 2025",
+    "time": "6:00 PM - 8:00 PM",
+    "location": "Café Mulassano, Piazza Castello",
+    "attendees": 12,
+    "maxAttendees": 20,
+    "category": "Language",
+    "description": "Practice Italian and other languages with fellow international students. Perfect for improving your conversation skills in a relaxed environment.",
+    "organizer": "POLITO Student Association",
+    "whatToKnow": [
+      "Please arrive 10 minutes early",
+      "No registration fee required",
+      "All language levels welcome",
+      "Contact organizer if you can't make it"
+    ],
+    "whatToBring": "Just bring yourself and enthusiasm to learn!"
+  },
+  {
+    "id": 3,
+    "name": "Hiking in Superga",
+    "date": "Saturday, December 28, 2025",
+    "time": "9:00 AM - 2:00 PM",
+    "location": "Superga Hill, Meeting Point: Sassi Station",
+    "attendees": 8,
+    "maxAttendees": 15,
+    "category": "Outdoor",
+    "description": "Enjoy a scenic hike with stunning views of Turin. We'll take the historic tram to Superga and explore the beautiful trails around the basilica.",
+    "organizer": "Turin Hiking Group",
+    "whatToKnow": [
+      "Moderate difficulty level",
+      "Wear comfortable hiking shoes",
+      "Bring water and snacks",
+      "Weather-dependent activity"
+    ],
+    "whatToBring": "Water bottle, snacks, comfortable shoes, camera"
+  },
+  {
+    "id": 4,
+    "name": "International Cooking Night",
+    "date": "Sunday, December 29, 2025",
+    "time": "5:00 PM - 9:00 PM",
+    "location": "Community Kitchen, Via Po 45",
+    "attendees": 15,
+    "maxAttendees": 25,
+    "category": "Food",
+    "description": "Share recipes from your country and taste dishes from around the world. Each participant brings a dish from their home country.",
+    "organizer": "International Foodies Community",
+    "whatToKnow": [
+      "Bring a dish to share (serves 4-6 people)",
+      "Kitchen facilities available",
+      "Vegetarian and vegan options welcome",
+      "Recipe exchange at the end"
+    ],
+    "whatToBring": "A dish from your country, recipe card (optional)"
+  },
+  {
+    "id": 5,
+    "name": "Board Game Evening",
+    "date": "Tuesday, December 31, 2025",
+    "time": "7:00 PM - 10:00 PM",
+    "location": "Caffè dei Giochi, Via San Massimo",
+    "attendees": 10,
+    "maxAttendees": 20,
+    "category": "Games",
+    "description": "Relax and play board games with fellow students. We have a collection of international games, or bring your favorite!",
+    "organizer": "POLITO Game Club",
+    "whatToKnow": [
+      "Games provided, but feel free to bring your own",
+      "No experience necessary",
+      "Snacks and drinks available for purchase",
+      "Friendly competitive atmosphere"
+    ],
+    "whatToBring": "Optional: your favorite board game"
+  },
+  {
+    "id": 6,
+    "name": "Museum Tour: Egyptian Museum",
+    "date": "Wednesday, January 1, 2026",
+    "time": "2:00 PM - 5:00 PM",
+    "location": "Egyptian Museum, Via Accademia delle Scienze",
+    "attendees": 20,
+    "maxAttendees": 30,
+    "category": "Culture",
+    "description": "Explore one of the world's finest Egyptian museums together. Guided tour included with student discount tickets.",
+    "organizer": "Cultural Explorers",
+    "whatToKnow": [
+      "Student discount available (bring student ID)",
+      "Guided tour starts at 2:30 PM",
+      "Audio guides available in multiple languages",
+      "Photography allowed (no flash)"
+    ],
+    "whatToBring": "Student ID, comfortable walking shoes"
+  }
+]
+

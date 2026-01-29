@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Language Learners",
+    "members": 156,
+    "description": "Practice and improve your language skills with fellow international students. We organize weekly conversation sessions, language exchange events, and cultural discussions.",
+    "category": "Language",
+    "history": [
+      "Founded in 2022 by POLITO students",
+      "Organized 50+ language exchange events",
+      "Active members from 30+ countries"
+    ],
+    "memberPhotos": [
+      { "name": "Alex", "country": "Germany" },
+      { "name": "Sara", "country": "Spain" },
+      { "name": "Marco", "country": "Italy" },
+      { "name": "Emma", "country": "France" },
+      { "name": "David", "country": "UK" }
+    ],
+    "socialLinks": {
+      "telegram": "https://t.me/languagelearners_polito",
+      "whatsapp": null
+    },
+    "rules": [
+      "Be respectful to all members",
+      "Use English as the common language",
+      "No spam or promotional content"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hiking & Outdoors",
+    "members": 89,
+    "description": "Explore the beautiful mountains and nature around Turin together. We organize regular hikes, outdoor activities, and nature photography sessions.",
+    "category": "Outdoor",
+    "history": [
+      "Started in 2021",
+      "Completed 30+ hiking trips",
+      "Explored Superga, Val di Susa, and more"
+    ],
+    "memberPhotos": [
+      { "name": "Luca", "country": "Italy" },
+      { "name": "Anna", "country": "Sweden" },
+      { "name": "Tom", "country": "Netherlands" }
+    ],
+    "socialLinks": {
+      "telegram": "https://t.me/hiking_turin",
+      "whatsapp": null
+    },
+    "rules": [
+      "Safety first - follow group leader",
+      "Bring appropriate gear",
+      "Respect nature and trails"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Photography Club",
+    "members": 67,
+    "description": "Capture the beauty of Turin and improve your photography skills. Weekly photo walks and monthly exhibitions.",
+    "category": "Hobby",
+    "history": [
+      "Started in 2023",
+      "3 photo exhibitions",
+      "Instagram: @polito_photography"
+    ],
+    "memberPhotos": [
+      { "name": "Nina", "country": "Norway" },
+      { "name": "Diego", "country": "Argentina" },
+      { "name": "Zoe", "country": "Australia" }
+    ],
+    "socialLinks": {
+      "telegram": "https://t.me/photography_polito",
+      "whatsapp": null
+    },
+    "rules": [
+      "Respect privacy when photographing",
+      "Share your best shots",
+      "Provide constructive feedback"
+    ]
+  }
+]
+
